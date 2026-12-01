@@ -477,3 +477,32 @@ th {
         gap: 14px;
     }
 }
+
+
+/* Copyright Footer */
+
+.site-footer {
+    margin-top: 45px;
+    padding: 22px 15px;
+    text-align: center;
+    border-top: 1px solid rgba(128, 128, 128, 0.18);
+    color: var(--text-secondary, #777);
+}
+
+.copyright-text {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.copyright-owner {
+    font-weight: 600;
+    color: var(--primary-color, #4f46e5);
+}
+
+.copyright-project {
+    margin: 5px 0 0;
+    font-size: 11px;
+    opacity: 0.7;
+    letter-spacing: 0.3px;
+}
